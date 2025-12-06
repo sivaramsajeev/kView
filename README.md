@@ -20,3 +20,8 @@ sudo nginx -c `pwd`/conf/nginx.conf
 
 sudo nginx -s reload -c /home/ubuntu/nginx.conf
 ```
+
+# Thanks to 
+
+- https://github.com/karlseguin/http.zig
+- https://github.com/vspaz/kafka.zig
