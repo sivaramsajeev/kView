@@ -1,0 +1,22 @@
+.{
+    .name = .kview,
+    .version = "0.0.0",
+    .fingerprint = 0xf779c5d35cd3447f,
+
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .kafka = .{
+            .url = "git+https://github.com/vspaz/kafka.zig.git?ref=main#18bdb83cce47447524a07e23df1ef65064c089ab",
+            .hash = "kafka-0.9.1-B87dFue-AAAFApq9ZPZBuFGuiWSz1beO2M17pgUFOmYA",
+        },
+        .httpz = .{
+            .url = "git+https://github.com/karlseguin/http.zig?ref=master#1c0ec3751c53e276d5e0c42b6d5481e72d9d1971",
+            .hash = "httpz-0.0.0-PNVzrEktBwCzPoiua-S8LAYo2tILqczm3tSpneEzLQ9L",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
